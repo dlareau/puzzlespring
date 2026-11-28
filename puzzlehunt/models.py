@@ -1841,6 +1841,7 @@ class EventManager(models.Manager):
                 hunt = team.hunt
             case Event.EventType.UPDATE:  # related object update
                 timestamp = related_object.time
+                extra_data = related_object.text[:400]
                 if related_object.puzzle is not None:
                     puzzle = related_object.puzzle
                 hunt = related_object.hunt
